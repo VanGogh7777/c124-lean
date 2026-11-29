@@ -1,6 +1,6 @@
 # Finite represented-core operational equality for C124
 
-This project formalizes the conditional finite-core counterpart of Lemma 4 in Mark Gladden’s C124 v0.4, §3.4, p. 5, Eq. (34), and the complete output comparison following Eq. (35). Section 8, p. 10, identifies the Lean scope. Appendix B, p. 11, describes the Choi factorization and finite local unitary realization. [C124 v0.4](paper/c124_manuscript_v0_4_finaldraft.pdf)
+This project formalizes the conditional finite-core counterpart of Lemma 4 in Mark Gladden’s C124 v0.4, §3.4, p. 5, Eq. (34), and the complete output comparison following Eq. (35). Section 8, p. 10, identifies the Lean scope. Appendix B, p. 11, describes the Choi factorization and finite local unitary realization. [C124 v0.4](https://github.com/VanGogh7777/c124-lean/blob/1201781d01d75d8813a1c0995884119c65ce3f8b/paper/c124_manuscript_v0_4_finaldraft.pdf)
 
 The three targets compare:
 

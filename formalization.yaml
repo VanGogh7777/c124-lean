@@ -17,6 +17,7 @@ sources:
     type: paper
     authors: [Mark Gladden]
     relationship: formalizes
+    id: https://github.com/VanGogh7777/c124-lean/blob/1201781d01d75d8813a1c0995884119c65ce3f8b/paper/c124_manuscript_v0_4_finaldraft.pdf
     location: C124 v0.4, §3.4, p. 5, Lemma 4, Eqs. (34)–(35), and §8, p. 10.
     note: >-
       The manuscript states product-core equality and gives the two output

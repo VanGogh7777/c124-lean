@@ -17,6 +17,7 @@ sources:
     type: paper
     authors: [Mark Gladden]
     relationship: formalizes
+    id: https://github.com/VanGogh7777/c124-lean/blob/1201781d01d75d8813a1c0995884119c65ce3f8b/paper/c124_manuscript_v0_4_finaldraft.pdf
     location: C124 v0.4, §3.4 Eq. (37), p. 5, and §8, p. 10.
     note: The paper uses the finite-core inequality in its positive-operator domination argument.
   - title: A New Proof of the Direct Part of Stein's Lemma in Quantum Hypothesis Testing
