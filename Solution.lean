@@ -2,8 +2,9 @@ module
 
 public import OperationalModel
 public import C124FunctionalProductCore
+public import C124FiniteCoreOrder
 
-/-! The three wrappers below are checked directly against the preserved finite-core proof. -/
+/-! The operational wrappers apply the preserved proofs. The order theorems are exported directly. -/
 
 @[expose] public section
 

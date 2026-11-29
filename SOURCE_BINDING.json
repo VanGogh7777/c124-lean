@@ -230,5 +230,7 @@
         "declaration_sha256": "59b92f96cc52340ce2cbff9dec7dc7edfe6f8f0e380f9f5d3eade92f2d5d96f9"
       }
     }
-  }
+  },
+  "combined_challenge_sha256": "d95bbb56bdbdecc845f576372e4a4aa38cbe4f809c9b69246b46383fd4167cea",
+  "combined_solution_sha256": "8c97136a1209a6805d75b4935c288962c6ba3df492d030ddaa76def535bdfb12"
 }

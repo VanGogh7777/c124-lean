@@ -1,8 +1,8 @@
-# Finite represented-core operational equality for C124
+# Finite-core operational equality and operator domination for C124
 
 This project formalizes the conditional finite-core counterpart of Lemma 4 in Mark Gladden’s C124 v0.4, §3.4, p. 5, Eq. (34), and the complete output comparison following Eq. (35). Section 8, p. 10, identifies the Lean scope. Appendix B, p. 11, describes the Choi factorization and finite local unitary realization. [C124 v0.4](https://github.com/VanGogh7777/c124-lean/blob/1201781d01d75d8813a1c0995884119c65ce3f8b/paper/c124_manuscript_v0_4_finaldraft.pdf)
 
-The three targets compare:
+The operational results establish:
 
 - Forward simulation of every original local protocol triple by a residual triple with the same full finite output matrix.
 - Reverse simulation by lifting each residual controller through the fixed intertwining unital star-algebra map, with the same work space and product blank.
@@ -18,4 +18,4 @@ The arXiv category `quant-ph` reflects the local quantum extraction problem. MSC
 
 The Lean code and included manuscript are licensed under [Apache-2.0](LICENSE). Mark Gladden is the responsible maintainer.
 
-The [finite-core operator domination project](order/README.md) covers Eq. (37) and uses its own Lake project and Comparator.
+The same Comparator checks Eq. (37) in its two forms. A bounded positive operator on a finite sum of copies of a complete complex Hilbert space is dominated by the finite-core dimension times the block-diagonal lift of its actual diagonal-block sum. For a nonempty finite core, the normalized lift gives the dimension-squared coefficient.

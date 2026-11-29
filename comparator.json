@@ -4,7 +4,9 @@
   "theorem_names": [
     "C124Operational.Palomar.functional_forward_output",
     "C124Operational.Palomar.functional_reverse_output",
-    "C124Operational.Palomar.product_core_functional_operational_equality"
+    "C124Operational.Palomar.product_core_functional_operational_equality",
+    "C124.finite_core_domination",
+    "C124.finite_core_domination_normalized"
   ],
   "definition_names": [],
   "permitted_axioms": [
