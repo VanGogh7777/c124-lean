@@ -1,0 +1,65 @@
+version: v0.4
+project:
+  name: Finite represented-core operational equality for local GHZ extraction
+  description: >-
+    Under fixed represented-corner and locality hypotheses, product core states
+    can be removed from three-party finite-output local extraction. Concrete
+    protocol transport in both directions preserves the full output
+    matrix and gives equality of the independently defined GHZ-fidelity suprema.
+  authors: [Mark Gladden]
+  responsible_maintainers: [Mark Gladden]
+  license: Apache-2.0
+classification:
+  arxiv: [quant-ph]
+  msc2020: ["81P47"]
+sources:
+  - title: A three-region obstruction to GHZ embezzlement in completely rational conformal nets
+    type: paper
+    authors: [Mark Gladden]
+    relationship: formalizes
+    location: C124 v0.4, §3.4, p. 5, Lemma 4, Eqs. (34)–(35), and §8, p. 10.
+    note: >-
+      The manuscript states product-core equality and gives the two output
+      directions. Section 8 identifies the formalized finite represented-core
+      counterpart and its explicit structural premises. Appendix B describes
+      the finite local channel realization used in the forward direction.
+  - title: Multipartite Embezzlement of Entanglement
+    type: paper
+    authors: [Lauritz van Luijk, Alexander Stottmeister, Henrik Wilming]
+    id: https://doi.org/10.22331/q-2025-07-30-1818
+    relationship: background
+    location: C124 manuscript reference [3].
+    note: Gives the multipartite operational setting motivating the three-party local-extraction comparison.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  scope: >-
+    Finite represented product cores, complete original and residual complex
+    Hilbert spaces, fixed local range and intertwining bridges, and actual
+    finite protocols. The supremum result uses an arbitrary normalized positive
+    continuous residual functional. Conformal-net instantiation, state normality,
+    infinite-core limits and the continuum obstruction retain analytic scope.
+automation:
+  methods:
+    - method: agent
+      framework: AbPh research and Lean verification workflows
+      tool_setup: Pinned Lean 4.36.0, Mathlib and Lean Lake Comparator
+      prompting_notes: AI systems contributed to the manuscript and wrote the Lean proofs.
+  notes: Mark Gladden designed and directed AbPh through EQP AI.
+review:
+  status: agent-reviewed
+  notes: The exact port passed local Lean and NanoDa Comparator checks and statement-fidelity review.
+alignment:
+  statements:
+    - source: C124 v0.4, §3.4, p. 5, Lemma 4, forward complete-output comparison following Eq. (35).
+      lean: C124Operational.Palomar.functional_forward_output
+      module: Solution
+      status: proved
+    - source: C124 v0.4, §3.4, p. 5, Lemma 4, reverse direction by ignoring the cores.
+      lean: C124Operational.Palomar.functional_reverse_output
+      module: Solution
+      status: proved
+    - source: C124 v0.4, §3.4, p. 5, Lemma 4, Eq. (34).
+      lean: C124Operational.Palomar.product_core_functional_operational_equality
+      module: Solution
+      status: proved

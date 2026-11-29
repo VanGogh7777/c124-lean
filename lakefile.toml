@@ -1,0 +1,64 @@
+name = "C124Operational"
+version = "0.1.0"
+defaultTargets = ["Solution"]
+moreLeanArgs = ["-j2", "-M8192", "-D", "Elab.async=false"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "NativeProofs"
+roots = [
+  "C124CorePilot",
+  "C124FiniteCore",
+  "C124FiniteCoreOrder",
+  "C124FiniteOutput",
+  "C124UCPChoi",
+  "C124ColumnSlice",
+  "C124UCPRealization",
+  "C124DensitySlice",
+  "C124BlockRepresentation",
+  "C124OriginalCompression",
+  "C124ProductDensity",
+  "C124RepresentedColumns",
+  "C124RepresentedGeometry",
+  "C124OriginalProduct",
+  "C124RepresentedState",
+  "C124OriginalStateInterface",
+  "C124FiniteVectorState",
+  "C124OriginalProductState",
+  "C124FiniteProtocol",
+  "C124JointOutput",
+  "C124ProductProtocol",
+  "C124ProtocolRealization",
+  "C124ProtocolTransport",
+  "C124ProductCoreComparison",
+  "C124GHZObjective",
+  "C124GHZTarget",
+  "C124MixedBlank",
+  "C124ProtocolLocality",
+  "C124OperationalProductCore",
+  "C124FunctionalDensity",
+  "C124FunctionalGHZ",
+  "C124FunctionalOutput",
+  "C124FunctionalProductCore",
+]
+
+[[lean_lib]]
+name = "OperationalModel"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Audit"

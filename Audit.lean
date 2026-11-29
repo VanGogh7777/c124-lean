@@ -1,0 +1,10 @@
+module
+
+import Solution
+
+#print axioms C124Operational.functional_forward_output
+#print axioms C124Operational.functional_reverse_output
+#print axioms C124Operational.product_core_functional_operational_equality
+#print axioms C124Operational.Palomar.functional_forward_output
+#print axioms C124Operational.Palomar.functional_reverse_output
+#print axioms C124Operational.Palomar.product_core_functional_operational_equality

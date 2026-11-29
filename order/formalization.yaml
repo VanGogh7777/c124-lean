@@ -1,0 +1,58 @@
+version: v0.4
+project:
+  name: Finite-core positive-operator domination on an arbitrary residual Hilbert space
+  description: >-
+    A positive bounded operator on a finite sum of copies of a complete
+    complex Hilbert space is bounded in Loewner order by the finite-core dimension
+    times the block-diagonal lift of its actual diagonal-block sum. The corresponding
+    normalized lift has the dimension-squared coefficient when the finite core is nonempty.
+  authors: [Mark Gladden]
+  license: Apache-2.0
+  responsible_maintainers: [Mark Gladden]
+classification:
+  arxiv: [math.FA]
+  msc2020: ["47A63"]
+sources:
+  - title: A three-region obstruction to GHZ embezzlement in completely rational conformal nets
+    type: paper
+    authors: [Mark Gladden]
+    relationship: formalizes
+    location: C124 v0.4, §3.4 Eq. (37), p. 5, and §8, p. 10.
+    note: The paper uses the finite-core inequality in its positive-operator domination argument.
+  - title: A New Proof of the Direct Part of Stein's Lemma in Quantum Hypothesis Testing
+    type: paper
+    authors: [Tomohiro Ogawa, Masahito Hayashi]
+    id: https://arxiv.org/abs/quant-ph/0110125v1
+    relationship: background
+    location: Appendix B, Lemma 2 and Eq. (35)
+    note: >-
+      Hayashi's pinching inequality supplies the first order comparison for a
+      density operator. The C124 statement uses an arbitrary bounded positive
+      operator and then dominates every diagonal block by their common sum.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  scope: >-
+    The comparison covers the bounded-operator inequality and exact normalization
+    for a finite core and arbitrary complete residual Hilbert space. The paper's
+    trace-class approximation and ordered continuum limits have separate evidence.
+automation:
+  methods:
+    - method: agent
+      framework: AbPh research and Lean verification workflows
+      tool_setup: Pinned Lean 4.36.0, Mathlib and Lean Lake Comparator
+      prompting_notes: AI systems contributed to the manuscript and wrote the Lean proofs.
+  notes: Mark Gladden designed and directed AbPh through EQP AI.
+review:
+  status: agent-reviewed
+  notes: The exact port passed local Lean and NanoDa Comparator checks and statement-fidelity review.
+alignment:
+  statements:
+    - source: C124 v0.4, §3.4, p. 5, Eq. (37), unnormalized bound.
+      lean: C124.finite_core_domination
+      module: Solution
+      status: proved
+    - source: C124 v0.4, §3.4, p. 5, Eq. (37), normalized bound.
+      lean: C124.finite_core_domination_normalized
+      module: Solution
+      status: proved

@@ -1,0 +1,234 @@
+{
+  "accepted_case": "DOTG13a-FINAL-LVE-DRE11",
+  "accepted_sources_in_dependency_order": {
+    "C124CorePilot": {
+      "accepted_sha256": "c819eb9e6bdad666e3a0ef457f2d17079f1f5f910c46ddfae2c5b58462232601",
+      "ported_sha256": "0a1f3398f064009327f6d6246f750d848f0b301dd957864573b727d0e611c203"
+    },
+    "C124FiniteCore": {
+      "accepted_sha256": "64059546dc6f4048debd9ff3794220d5a90af6a585292be1e6a54af8bd8b9a5b",
+      "ported_sha256": "3f37f220fdf5dd3fe9b63e441f22ee3c6f6a6f18bebd77075729d7c6a84b02c1"
+    },
+    "C124FiniteCoreOrder": {
+      "accepted_sha256": "e986ac6212f3936750f032e99e0e3256799d48418b5652d018cb97db6cd0f677",
+      "ported_sha256": "094e064c350570cf26850972fadc4a984cf3bb6310c610b9e9b80c9776d07a2f"
+    },
+    "C124FiniteOutput": {
+      "accepted_sha256": "37fde7784f8874455e59a65498c13ed7a02f8801e1c9a0ea2ed16c4476e6b4ef",
+      "ported_sha256": "7cc6cd215b66aa14b5300747693ccfc8bb106837823c2c6085593e8872b239d2"
+    },
+    "C124UCPChoi": {
+      "accepted_sha256": "190e51e1f107ca9b4ca3609292f05b84311017cfd866ee819ff7cfcc290d7686",
+      "ported_sha256": "e71ba1c399d41f802816c5358f5f0a4802aec1ee459215345fa1ebf3ad4a466c"
+    },
+    "C124ColumnSlice": {
+      "accepted_sha256": "2ac044bee91ac39cf3ed2ee646ee93297e268f295d9fd2a2cfad805a77760f77",
+      "ported_sha256": "27cdacc61700bc5d7de3f78cae8824cfaac3604573a1ff00872928047842ebd4"
+    },
+    "C124UCPRealization": {
+      "accepted_sha256": "256f116d54de958920a3611c9452ba0abaddcbfab16d099cb5bd1c1e62f1fd54",
+      "ported_sha256": "8ee1f9ebb61da5396fbae0b9ea6492e3b0d76902f7f1443e197b0bb9478a3542"
+    },
+    "C124DensitySlice": {
+      "accepted_sha256": "d7eac977ef64846e6b741a557d656ac5eef55507502555fcf2aa3ca66b1cf1d3",
+      "ported_sha256": "dadd261b51cd9f761f937b06922d30d63043aff01011480fd0cca202146d98c6"
+    },
+    "C124BlockRepresentation": {
+      "accepted_sha256": "86339497bda2b000adeb5626c9214b75c6d38e8e1fb463af4f57dcf7e2a22472",
+      "ported_sha256": "ea2aa1eda003b9b346a24bee7fc1a46a0bc379a6c888b16484d5ec45921ed5ac"
+    },
+    "C124OriginalCompression": {
+      "accepted_sha256": "04fde1c57f450e11cfcf3e5b010c4240320befa3b82111a607b235554a274316",
+      "ported_sha256": "2c6aa04a06c1dd92bbd35981ff22161f5e343e6665569f34d85c11b6d34eb202"
+    },
+    "C124ProductDensity": {
+      "accepted_sha256": "2d5044a147344e81792b40d00a743bbe1c5f9a22e60d0b9e3c12593dd07af22a",
+      "ported_sha256": "583f5138e96198ad698ed2e797e0689abb3d0f9bd6505f4fd0fed582a82b3669"
+    },
+    "C124RepresentedColumns": {
+      "accepted_sha256": "49338fd6677fdccf4f36ce33c7137470635e91443cf2faee856d87ff07f0630f",
+      "ported_sha256": "ad95581aba7c28a32f24bb641cca43a4c9e2073d6c018d68eb08b2fb0c664ad0"
+    },
+    "C124RepresentedGeometry": {
+      "accepted_sha256": "257d0210bb3532f8c139e36536533a5895e3501f9d79c1fe1a81419cbb21bf4b",
+      "ported_sha256": "7559d3caaafc0772549994ba92919694efce1e58dc165ee6160f52b5e32c9cde"
+    },
+    "C124OriginalProduct": {
+      "accepted_sha256": "e067fbdfc7745978eaf62b2cedc7fd23100b98967c7a0ecac680ec1291aa85b0",
+      "ported_sha256": "49222e2f26051a8ff2d9430245087822ad77e1214bb4c74914eb98df70aecc31"
+    },
+    "C124RepresentedState": {
+      "accepted_sha256": "4f2e95d73addfbe70a587cb15edaca38ed8e9ddd880dbd0bdac53e638a250790",
+      "ported_sha256": "d8c882e1cd2b681ace2d34854ac5a693dba00a1768217d804ad9aa4dd2dd6274"
+    },
+    "C124OriginalStateInterface": {
+      "accepted_sha256": "1dd895f859c1ef028cd3b0bad80aa518139d13616c0f9c53498a5b3ce24e6d14",
+      "ported_sha256": "8364ad933d55fc683243c78683e16d774b4d4760cbac6e1d24de14bf0b55672d"
+    },
+    "C124FiniteVectorState": {
+      "accepted_sha256": "8716b82504d9e38d6c3f4de21c0b15a5d2e7930693f403a8f47fbbe4533143d9",
+      "ported_sha256": "2a81cd207704a9f75aebce817c100f662e5a7ab51f4d369feff5a9b61fbf5ff6"
+    },
+    "C124OriginalProductState": {
+      "accepted_sha256": "5d39dd6dce18190bb4712884749d7d9556cf9bcea385f3b0e47a761fb15085f5",
+      "ported_sha256": "5918c4117b57ff4154c7577b1d9d8f41aa38d712538cd93a84ffe817b6ec7bfd"
+    },
+    "C124FiniteProtocol": {
+      "accepted_sha256": "f0f7aef5de10dadfc0ed8d7bc8a2ed354fff1ef50420c483632a9e7ef09795c7",
+      "ported_sha256": "a34bec5d8c553cf1df81c27fa47c66d2fd9cc3516623d6c63c180eef45594620"
+    },
+    "C124JointOutput": {
+      "accepted_sha256": "5d181858219cfa0b6140359d2ce4dc2e855d39f8df312139e442a8bbdd2c92f3",
+      "ported_sha256": "16ddc0857e1cf1bca612f9690e772a9cbe3c8a671252d7b4f33c285d2de4decc"
+    },
+    "C124ProductProtocol": {
+      "accepted_sha256": "0efaee76b859c2b3953c75accbc62d953a21df11f34a5f6150817a6469cb22b5",
+      "ported_sha256": "449f48c9717e311851821613124b04ab0a3835647da9801654c9a2c88338bc89"
+    },
+    "C124ProtocolRealization": {
+      "accepted_sha256": "73c3b9c42ab4ff40e004321775b888ad080296e4bff82600f254bd602136433d",
+      "ported_sha256": "d28b69330975cbd813e95c12cb4f8882d61f00085e9ba454becd17abc9a29b10"
+    },
+    "C124ProtocolTransport": {
+      "accepted_sha256": "f430a39d7203609f9f69e2246c172a16f81de5f24a872cb60137aa3b0545eadc",
+      "ported_sha256": "2f37f4f48ff70a254af6c70a71d460f756c2acd6ff2329706467c087218077eb"
+    },
+    "C124ProductCoreComparison": {
+      "accepted_sha256": "92243c933b7ae77bfc5792755154bb3f1380b5fee0b13ff6ab2fd6da610e9a1a",
+      "ported_sha256": "23491c7ccb2b235914aca4c00b8e2746b3e2f4835c15617e8bdf4f8083eaae62"
+    },
+    "C124GHZObjective": {
+      "accepted_sha256": "07968a7ecf2293d73f13a24d4114d952bae99d5d3e190ac4de636aaf23871663",
+      "ported_sha256": "9e397f0ede3272ae6c14d1e5f24747da3dff62cef0c93eadfddb0d4fda787a0b"
+    },
+    "C124GHZTarget": {
+      "accepted_sha256": "95351bf7e281f2b10af82b4a0a4ef226feb04d1566e7ab886410bbc518a4479f",
+      "ported_sha256": "cbde9c64ecfb69219a02e4ed9c87928e1e2e8be53e3493d8992c1368d86b2c7f"
+    },
+    "C124MixedBlank": {
+      "accepted_sha256": "87adff7e8a61c2cf03a97e6c1c28df23b0b832f228484d9dcebd1f92328b3b93",
+      "ported_sha256": "23d07e2d3001aaefbef69f2d033fd9f8591bc1ae415aa6f88e1960876fe9db6a"
+    },
+    "C124ProtocolLocality": {
+      "accepted_sha256": "9f5489a75acbdca5c4cad5a8c6e806d5f476dd2d8f65ddea89f51786d1ac5c39",
+      "ported_sha256": "8aacb6be47623aef9aee4c8d0c0e7a3230e02eef1ce23db20260f36bc7be696c"
+    },
+    "C124OperationalProductCore": {
+      "accepted_sha256": "df1d1c6e39141d6b21660831b5dea29c074d7ffd1b343c81f7be0516f7504174",
+      "ported_sha256": "1773198f8f25c70bdd393b647e2c3daf6dbf91d578421f87b5d7eafda1f5610a"
+    },
+    "C124FunctionalDensity": {
+      "accepted_sha256": "623c59d3328ed7c591f5b85c6aa7897ddb886821de8b773c7d8b1133c4dc18cb",
+      "ported_sha256": "8c9bf6727d893eb5f55f439203ef1892b5efa9ed7015763ac1d9acdf112b0cec"
+    },
+    "C124FunctionalGHZ": {
+      "accepted_sha256": "20b145360614476104e6b1f3ea747fb88dc2d09e09446e29f5bfdb181bce98dc",
+      "ported_sha256": "f6bb5e289ee03f43dffe8ccfc6c796e96cafb0d0958d2f2271f4f766125205be"
+    },
+    "C124FunctionalOutput": {
+      "accepted_sha256": "c0494922f9c8f8faa219ebeebdc3d76b3d2b9afa9eede4a7dc7920a3c76ed7ae",
+      "ported_sha256": "ab965ca55d5ebae5cbe2e71eec9c407bab38802da5f7899bf71cffa4db0306c1"
+    },
+    "C124FunctionalProductCore": {
+      "accepted_sha256": "5b8076e5c07daee0112ece5edfa21604ecd7ec84537b4c9799810b95a9ac16c5",
+      "ported_sha256": "b566f53c4df33c70818fca20933f932773168b9491008b5ba7fa7e18c07c577f"
+    }
+  },
+  "accepted_reconciled_cold": "/mnt/d/ml/abph/abph-lean/cases/DOTG13a-FINAL-LVE-DRE11/checks/FINAL_COLD_RECONCILIATION_20261021.json",
+  "port_changes": [
+    "Use module headers, public imports, and exposed public sections.",
+    "Keep original inline axiom receipts in the accepted sources. Use a separate Audit target here.",
+    "Reuse the adjacent order port's two additional narrow Mathlib instance and continuous-operator imports.",
+    "Public wrapper statements use the same concrete output and product-state evaluation by direct definitional equality.",
+    "In C124FiniteVectorState, use Mathlib's current spelling continuous_finsetSum and import its defining module.",
+    "Move 15 verbatim fixed declarations, including the matrix-map proof, into the shared model prelude."
+  ],
+  "model_factoring": {
+    "baseline_binding_sha256": "bd6e21ae0d920514b1e82da04e9448acfa25be5924586f3b4a3284cd868dbc50",
+    "challenge_sha256": "489d3de1a2b245604e318458f4607aa769cd89d027bf3b1c1f9f122a63d11e4e",
+    "independently_importable_model": {
+      "path": "OperationalModel.lean",
+      "sha256": "83deeab22a0c5c344e7d01824b9f716b021c23ff67959913f08e5bfa6438a987",
+      "bytes": 9861,
+      "lines": 215,
+      "exact_challenge_prefix": true
+    },
+    "moved_declarations": {
+      "C124RepresentedColumns.Columns": {
+        "start_line": 20,
+        "end_line": 28,
+        "declaration_sha256": "4d2c57561326fb255f78ab78f93733bd82c66d82b9899f1e2a7d637166374ed1"
+      },
+      "C124RepresentedColumns.Cross": {
+        "start_line": 30,
+        "end_line": 35,
+        "declaration_sha256": "6ff55153d47f47d07094fe82a7fed066c3ac36dd31004254896ba377f0d663c8"
+      },
+      "C124RepresentedGeometry.Corner": {
+        "start_line": 17,
+        "end_line": 28,
+        "declaration_sha256": "28e3fc115df332f8e180473e9ac6c4e1ec0ea3f135e3834715ddd3617105662c"
+      },
+      "C124RepresentedGeometry.Corner.b": {
+        "start_line": 33,
+        "end_line": 33,
+        "declaration_sha256": "3a59c71bb3dbb3ae192f08860ded3c2a07f314ed95b97ac9a12d5be890383900"
+      },
+      "C124RepresentedGeometry.columnsAtBase": {
+        "start_line": 69,
+        "end_line": 70,
+        "declaration_sha256": "d79b4133b08cc3c94a83fa1454abe1e6e98d91d5f8558ffd7d523d87332a9314"
+      },
+      "C124RepresentedGeometry.localBlocks": {
+        "start_line": 131,
+        "end_line": 134,
+        "declaration_sha256": "f77f082729c20154cb14292a79bd8da55a1542b3291fbb5f69a4eb54f71a58b8"
+      },
+      "C124RepresentedGeometry.Local": {
+        "start_line": 136,
+        "end_line": 138,
+        "declaration_sha256": "0a13a5feb5d08fb8ee368554b5da787df5268e22552d435e4f6d950e640b1658"
+      },
+      "C124RepresentedState.sandwichMap": {
+        "start_line": 28,
+        "end_line": 29,
+        "declaration_sha256": "384a99f32535bde7c97d4a72e7ef789a07ba98b1b3d83687a11cacc9e2f6dcab"
+      },
+      "C124FiniteProtocol.Protocol": {
+        "start_line": 133,
+        "end_line": 145,
+        "declaration_sha256": "8129c00861194c786373e37b98d071b71a9490430a6caa0d90b9c858198706fa"
+      },
+      "C124FiniteProtocol.Protocol.coefficient": {
+        "start_line": 186,
+        "end_line": 188,
+        "declaration_sha256": "8f9b73a062f87a8d3c0755f158616992bfce9fd564c0da98d988040ceea73f10"
+      },
+      "C124JointOutput.Commutes": {
+        "start_line": 27,
+        "end_line": 29,
+        "declaration_sha256": "4bb4b428c7c749e20854a444fe1b3b36e33e9a11f073c22b9bf2879dbecbfb8b"
+      },
+      "C124JointOutput.jointCoefficient": {
+        "start_line": 59,
+        "end_line": 64,
+        "declaration_sha256": "d30aa49d409ee4b1a85c249ebb4a9c811db903d7d66b45259e4218da06e9a907"
+      },
+      "C124GHZObjective.ghzFidelity": {
+        "start_line": 15,
+        "end_line": 17,
+        "declaration_sha256": "8b63b7435cda46f704d0dbefce4d7a1d9069f2012d1ad73f5d668b5dd382d4e9"
+      },
+      "C124ProtocolTransport.matrix_map_one": {
+        "start_line": 20,
+        "end_line": 26,
+        "declaration_sha256": "f1f28cbd12c2f6a4d1b47eadd0f1eae2c1e8814ca39b9bc69baf61cc67580afe"
+      },
+      "C124ProtocolTransport.Bridge": {
+        "start_line": 71,
+        "end_line": 83,
+        "declaration_sha256": "59b92f96cc52340ce2cbff9dec7dc7edfe6f8f0e380f9f5d3eade92f2d5d96f9"
+      }
+    }
+  }
+}

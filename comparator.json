@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "C124Operational.Palomar.functional_forward_output",
+    "C124Operational.Palomar.functional_reverse_output",
+    "C124Operational.Palomar.product_core_functional_operational_equality"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
