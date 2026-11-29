@@ -55,11 +55,6 @@ theorem coreLift_apply (S : H →L[ℂ] H) (x : Core I H) (i : I) :
     coreInj_adjoint_apply, coreInj_apply]
   simp [PiLp.single_apply]
 
-/-- The operator tau_core tensor S for tau_core = I_core/d.
-Its block-diagonal realization is explicit; no residual finite-dimensional assumption. -/
-def normalizedCoreLift (S : H →L[ℂ] H) : Core I H →L[ℂ] Core I H :=
-  (Fintype.card I : ℂ)⁻¹ • coreLift S
-
 /-- Exact normalization: d² (tau_core tensor S) = d (I_core tensor S). -/
 theorem normalizedCoreLift_coefficient [Nonempty I] (S : H →L[ℂ] H) :
     (Fintype.card I : ℂ) ^ 2 • normalizedCoreLift (I := I) S =

@@ -1,6 +1,7 @@
 module
 
 public import C124CorePilot
+public import OperationalModel
 
 /-! Finite-core order comparison from C124 v0.4, §3.4 and §8. -/
 
@@ -14,12 +15,6 @@ namespace C124
 
 variable {I H : Type*} [Fintype I] [DecidableEq I]
   [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
-
-abbrev Core (I H : Type*) := PiLp 2 (fun _ : I => H)
-
-def coreInj (i : I) : H →L[ℂ] Core I H :=
-  (PiLp.continuousLinearEquiv 2 ℂ (fun _ : I => H)).symm.toContinuousLinearMap.comp
-    (ContinuousLinearMap.single ℂ (fun _ : I => H) i)
 
 @[simp] theorem coreInj_apply (i : I) (x : H) :
     coreInj i x = PiLp.single 2 i x := rfl
@@ -44,14 +39,6 @@ theorem sum_coreInj (x : Core I H) : ∑ i, coreInj i (x i) = x := by
     (ContinuousLinearMap.sum_comp_single ℂ (fun _ : I => H)
       (PiLp.continuousLinearEquiv 2 ℂ (fun _ : I => H)).symm.toContinuousLinearMap
       (WithLp.ofLp x))
-
-/-- Finite-core partial trace: sum of the actual bounded diagonal blocks. -/
-def corePartialTrace (T : Core I H →L[ℂ] Core I H) : H →L[ℂ] H :=
-  ∑ i, (coreInj i).adjoint ∘L T ∘L coreInj i
-
-/-- The bounded block-diagonal operator representing I_core tensor S. -/
-def coreLift (S : H →L[ℂ] H) : Core I H →L[ℂ] Core I H :=
-  ∑ i, coreInj i ∘L S ∘L (coreInj i).adjoint
 
 theorem corePartialTrace_positive (T : Core I H →L[ℂ] Core I H) (hT : 0 ≤ T) :
     (corePartialTrace T).IsPositive := by

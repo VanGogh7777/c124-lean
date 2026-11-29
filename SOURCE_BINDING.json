@@ -7,11 +7,11 @@
     },
     "C124FiniteCore": {
       "accepted_sha256": "64059546dc6f4048debd9ff3794220d5a90af6a585292be1e6a54af8bd8b9a5b",
-      "ported_sha256": "3f37f220fdf5dd3fe9b63e441f22ee3c6f6a6f18bebd77075729d7c6a84b02c1"
+      "ported_sha256": "bfa965cf17b66453ddc88607eefe089ebede21adf8d43f941ef30327ee529a58"
     },
     "C124FiniteCoreOrder": {
       "accepted_sha256": "e986ac6212f3936750f032e99e0e3256799d48418b5652d018cb97db6cd0f677",
-      "ported_sha256": "094e064c350570cf26850972fadc4a984cf3bb6310c610b9e9b80c9776d07a2f"
+      "ported_sha256": "ad5a55185495203f6856f853150f9955c408b68e8ec607cdc304483eb8d1eab7"
     },
     "C124FiniteOutput": {
       "accepted_sha256": "37fde7784f8874455e59a65498c13ed7a02f8801e1c9a0ea2ed16c4476e6b4ef",
@@ -141,7 +141,8 @@
     "Reuse the adjacent order port's two additional narrow Mathlib instance and continuous-operator imports.",
     "Public wrapper statements use the same concrete output and product-state evaluation by direct definitional equality.",
     "In C124FiniteVectorState, use Mathlib's current spelling continuous_finsetSum and import its defining module.",
-    "Move 15 verbatim fixed declarations, including the matrix-map proof, into the shared model prelude."
+    "Move 15 verbatim fixed declarations, including the matrix-map proof, into the shared model prelude.",
+    "Move Core, coreInj, corePartialTrace, coreLift and normalizedCoreLift to the Mathlib-only model prelude shared verbatim by the combined Challenge and Solution-side import. Retain the existing proof bodies."
   ],
   "model_factoring": {
     "baseline_binding_sha256": "bd6e21ae0d920514b1e82da04e9448acfa25be5924586f3b4a3284cd868dbc50",
@@ -231,6 +232,13 @@
       }
     }
   },
-  "combined_challenge_sha256": "d95bbb56bdbdecc845f576372e4a4aa38cbe4f809c9b69246b46383fd4167cea",
-  "combined_solution_sha256": "8c97136a1209a6805d75b4935c288962c6ba3df492d030ddaa76def535bdfb12"
+  "combined_challenge_sha256": "0e050d9377ae201a340bb0707485b31f9da8380a31342c56d8a984b9ab64b4b0",
+  "combined_solution_sha256": "8c97136a1209a6805d75b4935c288962c6ba3df492d030ddaa76def535bdfb12",
+  "combined_model_factoring": {
+    "model": "OperationalModel.lean",
+    "sha256": "47ec97320510e8c9ebcaae6ac3c2a3d6bc6ffb5e39b0054c48eddadfe6397948",
+    "bytes": 11143,
+    "lines": 246,
+    "exact_challenge_prefix": true
+  }
 }
